@@ -54,10 +54,28 @@ const mockAvailableOpportunities = [
   }
 ]
 
+// Type definitions
+interface CV {
+  id: string
+  fileName: string
+  opportunityId: string
+  professorName: string
+  university: string
+  uploadDate: Date
+  fileSize: number
+  status: 'active' | 'archived'
+}
+
+interface CVFormData {
+  opportunityId: string
+  file: File | null
+  fileName: string
+}
+
 export default function CVsPage() {
   const [cvs, setCVs] = useState(mockCVs)
 
-  const handleAddCV = (data: any) => {
+  const handleAddCV = (data: CVFormData) => {
     const newCV = {
       id: Date.now().toString(),
       fileName: data.fileName,
@@ -71,7 +89,7 @@ export default function CVsPage() {
     setCVs(prev => [newCV, ...prev])
   }
 
-  const handleEditCV = (cv: any) => {
+  const handleEditCV = (cv: CV) => {
     console.log("Edit CV:", cv)
     // Implementation for editing CV
   }
@@ -80,12 +98,12 @@ export default function CVsPage() {
     setCVs(prev => prev.filter(cv => !cvIds.includes(cv.id)))
   }
 
-  const handleViewCV = (cv: any) => {
+  const handleViewCV = (cv: CV) => {
     console.log("View CV:", cv)
     // Implementation for viewing CV
   }
 
-  const handleDownloadCV = (cv: any) => {
+  const handleDownloadCV = (cv: CV) => {
     console.log("Download CV:", cv)
     // Implementation for downloading CV
   }

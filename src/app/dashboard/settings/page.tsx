@@ -95,14 +95,14 @@ export default function SettingsPage() {
     }))
   }
 
-  const handlePrivacyChange = (key: keyof PrivacySettings, value: any) => {
+  const handlePrivacyChange = (key: keyof PrivacySettings, value: string | boolean) => {
     setPrivacy(prev => ({
       ...prev,
       [key]: value
     }))
   }
 
-  const handleSecurityChange = (key: keyof SecuritySettings, value: any) => {
+  const handleSecurityChange = (key: keyof SecuritySettings, value: string | boolean) => {
     setSecurity(prev => ({
       ...prev,
       [key]: value
@@ -254,7 +254,7 @@ export default function SettingsPage() {
                 <Checkbox
                   id="show-passwords"
                   checked={showPasswords}
-                  onCheckedChange={setShowPasswords}
+                  onCheckedChange={(checked) => setShowPasswords(!!checked)}
                 />
                 <Label htmlFor="show-passwords" className="text-sm">
                   Show passwords
