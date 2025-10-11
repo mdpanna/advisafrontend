@@ -185,10 +185,10 @@ export function ResearchMatching({ matchingData }: ResearchMatchingProps) {
         <CardHeader>
           <CardTitle className="flex items-center gap-2">
             <Users className="h-5 w-5" />
-            Professor's Research Focus
+            Professor&apos;s Research Focus
           </CardTitle>
           <CardDescription>
-            {matchingData.professorName}'s areas of expertise
+            {matchingData.professorName}&apos;s areas of expertise
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -231,7 +231,7 @@ export function ResearchMatching({ matchingData }: ResearchMatchingProps) {
                   <li>• Limited overlap. Focus on how your unique perspective could contribute.</li>
                 )}
                 <li>• Emphasize your experience in: {matchingData.matchedInterests.slice(0, 2).join(', ')}</li>
-                <li>• Research the professor's recent work in shared interest areas</li>
+                <li>• Research the professor&apos;s recent work in shared interest areas</li>
               </ul>
             </div>
           </div>

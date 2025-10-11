@@ -5,7 +5,7 @@ import { SOPForm } from "@/components/sops/sop-form"
 import { SOPTable } from "@/components/sops/sop-table"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { FileText, Upload, Users, BookOpen } from "lucide-react"
+import { BookOpen, Users, Upload } from "lucide-react"
 
 // Mock data
 const mockSOPs = [

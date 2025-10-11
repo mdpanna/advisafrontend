@@ -14,16 +14,13 @@ import {
   Settings, 
   Lock, 
   Bell, 
-  Eye, 
-  EyeOff, 
   Trash2, 
   Shield, 
   Download,
   Moon,
   Sun,
   Globe,
-  Mail,
-  Smartphone
+  Mail
 } from "lucide-react"
 
 interface NotificationSettings {
